@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>LudoBestiaire</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter&family=Kay+Pho+Du&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<section id="home" aria-label="Accueil">
+  <h1 class="titre">MEMORY</h1>
+  <button class="tap" id="tap" type="button" aria-label="Taper pour jouer"></button>
+</section>
+
+<section id="game" hidden aria-label="Jeu de memory">
+  <div class="barre">
+    <button class="pilule" id="menu" type="button">MENU</button>
+  </div>
+  <p class="consigne">Cliquez sur deux cartes faces cachées dans la grille pour les retourner : si elles forment une paire identique, elles sont validées, tandis que si elles sont différentes, elles se retournent. Le but est de révéler toutes les paires de la grille.</p>
+  <div class="grille" id="grille"></div>
+  <div id="bravo" hidden role="dialog" aria-modal="true" aria-labelledby="bravo-titre">
+    <div class="bravo-boite">
+      <h2 id="bravo-titre">Félicitations !</h2>
+      <p>Vous avez révélé toutes les paires du bestiaire.</p>
+      <button class="pilule" id="rejouer" type="button">REJOUER</button>
+    </div>
+  </div>
+  <p class="sr" id="live" aria-live="polite" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
